@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ellen_joe/zzz/</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* --- 1. Kirish sahifasi (Logo sahifasi) --- */
+  .intro {
+    height: 100vh;
+    width: 100%;
+    background: radial-gradient(circle at center, #111 0%, #000 80%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 2s ease forwards;
+    position: relative;
+  }
+
+  .intro img {
+    width: 250px;
+    height: auto;
+    opacity: 0;
+    animation: logoAppear 3s ease forwards;
+  }
+
+  .intro h1 {
+    font-size: 3em;
+    margin-top: 20px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    opacity: 0;
+    animation: textAppear 3s ease 0.8s forwards;
+  }
+
+  @keyframes fadeIn {
+    from { background-color: #000; }
+    to { background-color: #050505; }
+  }
+
+  @keyframes logoAppear {
+    0% { opacity: 0; transform: scale(0.6) translateY(40px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+  }
+
+  @keyframes textAppear {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Scroll pastga tushganda yo‘qolish effekti */
+  .intro.hidden {
+    opacity: 0;
+    transform: translateY(-100px);
+    transition: all 1.2s ease;
+  }
+
+  /* --- 2. Yuqoridagi harakatlanuvchi rasm qatori --- */
+  .scroll-container {
+    display: flex;
+    gap: 20px;
+    animation: scroll 25s linear infinite;
+    margin-top: 80px;
+  }
+
+  .scroll-container img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+  @keyframes scroll {
+    from { transform: translateX(100%); }
+    to { transform: translateX(-100%); }
+  }
+
+  /* --- 3. Pastki qatordagi rasm qatori --- */
+  .bottom-scroll {
+    display: flex;
+    gap: 15px;
+    animation: scrollBottom 30s linear infinite;
+    margin-top: 100px;
+  }
+  
+
+  .bottom-scroll img {
+    width: 200px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  @keyframes scrollBottom {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(100%); }
+  }
+
+  /* --- 4. Ellen Joe bo‘limi (avvalgi qism) --- */
+  .ellen-section {
+    background-color: #000;
+    color: white;
+    padding: 150px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .ellen-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    opacity: 0;
+    transform: translateY(100px);
+    transition: all 1.5s ease;
+  }
+
+  .ellen-container.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .ellen-image img {
+    width: 330px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.3);
+    transition: transform 0.6s ease;
+  }
+
+  .ellen-image img:hover {
+    transform: scale(1.05);
+  }
+
+  .ellen-info {
+    max-width: 350px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 25px 30px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.1);
+  }
+
+  .ellen-title {
+    font-size: 2em;
+    margin-bottom: 15px;
+    text-align: center;
+    letter-spacing: 2px;
+  }
+
+  .ellen-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .ellen-table td {
+    padding: 8px 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  
+</style>
+
+</head>
+<body>
+
+<!-- ✅ 1. Bosh sahifa — Ellen Joe logo sahifasi -->
+<section class="intro" id="intro">
+  <img src="shu_rasm-removebg-preview.png" alt="Ellen Joe logo">
+  <h1>Ellen Joe</h1>
+</section>
+
+<!-- ✅ 2. Harakatlanuvchi rasm qatori -->
+<div class="scroll-container">
+  <img src="896cc375501ed8d0fcaeb56ea328395a.jpg" alt="rasm1">
+  <img src="363250dfac2f7d0d498f9f650ad923ea.jpg" alt="rasm2">
+  <img src="3.jpg" alt="rasm3">
+  <img src="4.jpg" alt="rasm4">
+  <img src="5.jpg" alt="rasm5">
+  <img src="6.jpg" alt="rasm6">
+  <img src="7.jpg" alt="rasm7">
+  <img src="8.jpg" alt="rasm8">
+  <img src="9.jpg" alt="rasm9">
+  <img src="10.jpg" alt="rasm10">
+</div>
+
+<!-- ✅ 3. Pastdagi kichikroq rasm qatori -->
+<div class="bottom-scroll">
+  <img src="11.jpg" alt="past1">
+  <img src="12.jpg" alt="past2">
+  <img src="13.jpg" alt="past3">
+  <img src="14.jpg" alt="past4">
+  <img src="15.jpg" alt="past5">
+  <img src="16.jpg" alt="past6">
+</div>
+
+<!-- ✅ 4. Ellen Joe haqida bo‘lim -->
+<section class="ellen-section" id="ellen-section">
+  <div class="ellen-container">
+    <div class="ellen-image">
+      <img src="./7.jpg" alt="Ellen Joe">
+    </div>
+    <div class="ellen-info">
+      <h2 class="ellen-title">Ellen Joe</h2>
+      <table class="ellen-table">
+        <tr><td><strong>Age:</strong></td><td>22</td></tr>
+        <tr><td><strong>Origin:</strong></td><td>New Eridu</td></tr>
+        <tr><td><strong>Occupation:</strong></td><td>Agent</td></tr>
+        <tr><td><strong>Affiliation:</strong></td><td>Cunning Hares</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Scroll pastga tushganda intro yo‘qoladi
+  window.addEventListener("scroll", () => {
+    const intro = document.querySelector(".intro");
+    if (window.scrollY > 150) {
+      intro.classList.add("hidden");
+    } else {
+      intro.classList.remove("hidden");
+    }
+  });
+
+  // Ellen Joe chiqish animatsiyasi
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  });
+
+  const ellenSection = document.querySelector('.ellen-container');
+  observer.observe(ellenSection);
+</script>
+
+<!-- ✅ 5. Ellen Joe About bo‘limi -->
+<section class="ellen-about" id="ellen-about">
+  <div class="ellen-about-container">
+    <img src="ishlasin-removebg-preview.png" alt="Ellen Joe" class="ellen-about-img">
+
+    <div class="ellen-about-info">
+      <h2>
+        <a href="https://zenless-zone-zero.fandom.com/wiki/Ellen_Joe" target="_blank">
+          Ellen Joe About Information
+        </a>
+      </h2>
+      <p>
+        ZZZ Ellen J — New Eridu shahridagi “Cunning Hares” jamoasining eng sovuq va
+        sirli a’zolaridan biri. U o‘zining muz kuchlari bilan janglarda
+        aniqlik va aniqlikni afzal ko‘radi.
+      </p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .ellen-about {
+    background-color: #000;
+    color: #fff;
+    padding: 120px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .ellen-about-container {
+    text-align: center;
+    max-width: 700px;
+    animation: fadeUp 1.5s ease forwards;
+    opacity: 0;
+    transform: translateY(50px);
+  }
+
+  .ellen-about-container img {
+    width: 300px;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+    transition: transform 0.5s ease;
+  }
+
+  .ellen-about-container img:hover {
+    transform: scale(1.05);
+  }
+
+  .ellen-about-info h2 a {
+    color: #00bfff;
+    text-decoration: none;
+    font-size: 1.8em;
+    letter-spacing: 2px;
+  }
+
+  .ellen-about-info h2 a:hover {
+    color: #fff;
+    text-decoration: underline;
+  }
+
+  .ellen-about-info p {
+    margin-top: 15px;
+    line-height: 1.6;
+    font-size: 1.1em;
+    color: #ccc;
+  }
+
+  @keyframes fadeUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>
+
+    <!-- ✅ 5. Download bo‘limi -->
+<section class="download-section">
+  <div class="download-card">
+    <img src="zzz.png" alt="ZZZ logo">
+    <a href="https://zenless.hoyoverse.com/en-us/" target="_blank" class="download-link">
+      Download
+    </a>
+  </div>
+</section>
+
+<style>
+  /* ✅ Download bo‘limi dizayni */
+  .download-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 0;
+    background-color: #000;
+  }
+
+  .download-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: red;
+    padding: 15px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .download-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px rgba(255, 0, 0, 0.7);
+  }
+
+  .download-card img {
+    width: 60px;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .download-link {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+  }
+
+  .download-link:hover {
+    text-decoration: underline;
+  }
+</style>
+
+  <!-- ✅ 6. Ellen Joe Videos bo‘limi -->
+<section class="ellen-videos" id="ellen-videos">
+  <h2 class="video-title">Ellen Joe Videos</h2>
+  <div class="video-grid">
+    <video src="Ellen Joe __ Wutiwant - ZZZ Edit.mp4" controls></video>
+    <video src="zzzzz.mp4" controls></video>
+    <video src="ELLEN.mp4" controls></video>
+    <video src="video.mp4" controls></video>
+  </div>
+</section>
+
+<style>
+
+.ellen-videos {
+  background-color: #000;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.video-title {
+  font-size: 2.5em;
+  margin-bottom: 50px;
+  letter-spacing: 2px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  align-items: center;
+  animation: floatVideos 10s linear infinite;
+}
+
+.video-grid video {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.video-grid video:hover {
+  transform: scale(1.05) translateY(-10px);
+  box-shadow: 0 0 35px rgba(255, 255, 255, 0.6);
+}
+
+@keyframes floatVideos {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(15px); }
+  100% { transform: translateY(0px); }
+}
+</style>
+
+  
+
+  
+
+
+
+
+
+  
+
+  
+
+  
+  
+</body>
+</html>
